@@ -2,8 +2,6 @@
 __pycache__/
 *.py[cod]
 .env
-data/fuel-prices-for-be-assessment.csv
-data/station-coordinates.csv
 .DS_Store
 DEMO.md
 FuelRoute.postman_collection.json
